@@ -39,10 +39,15 @@ with st.sidebar:
         value=os.getenv("GEMINI_API_KEY", ""),
         help="Get a free key at aistudio.google.com (No credit card required)."
     )
-    model_choice = st.selectbox(
-        "Free Model",
-        ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
-    )
+                model_choice = st.selectbox(
+                    "Free Model",
+                    [
+                        "gemini-3.5-flash-lite",
+                        "gemini-2.5-flash-lite",
+                        "gemini-2.5-flash",
+                    ],
+                )
+
     st.divider()
     st.info("Tip: Bina API key ke bhi Tasks, Clients, Projects aur Reports tabs 100% offline kaam karte hain.")
 
