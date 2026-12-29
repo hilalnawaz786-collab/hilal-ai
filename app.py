@@ -39,12 +39,12 @@ with st.sidebar:
         value=os.getenv("GEMINI_API_KEY", ""),
         help="Get a free key at aistudio.google.com (No credit card required)."
     )
-                model_choice = st.selectbox(
-                    "Free Model",
-                    [
-                        "gemini-3.5-flash-lite",
-                        "gemini-2.5-flash-lite",
-                        "gemini-2.5-flash",
+    model_choice = st.selectbox(
+     "Free Model",
+        [
+         "gemini-3.5-flash-lite",
+         "gemini-2.5-flash-lite",
+         "gemini-2.5-flash",
                     ],
                 )
 
